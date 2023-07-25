@@ -1,4 +1,3 @@
-## Installation
 To install ***Samurai Game*** on `android`, navigate within this repository to the `release` section and download the **APK** file.
 Copy the **APK** file to your device and before proceeding with the installation, make sure to enable the function: `Install from unknown sources`.
 
