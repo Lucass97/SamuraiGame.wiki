@@ -1,6 +1,6 @@
 **Samurai Game** was developed and conceived by [Luca Gregori](https://www.linkedin.com/in/l-gregori/).
 
-<img src="docs/screenshot2.png" alt="Credits" style="max-width: 50%;" />
+<img src="https://github.com/Lucass97/SamuraiGame/blob/main/docs/screenshot2.png" alt="Credits" style="max-width: 50%;" />
 
 
 For the development of the game, the Godot game engine was used. You can find more information about Godot and its features at the [official Godot website](https://godotengine.org/). The version used for developing Samurai Game was ``3.3.4``.
