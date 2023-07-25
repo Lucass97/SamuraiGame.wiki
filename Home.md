@@ -12,19 +12,3 @@ For more information, please refer to the [References](#references) section.
 ![Demo](https://github.com/Lucass97/SamuraiGame/blob/main/docs/demo.gif)
 
 You can watch a complete gameplay video showcasing all the features of the game at the following [link](https://www.youtube.com/watch?v=1PkdDnxIpIU).
-
----
-
-## Table of Contents
-- [Wiki](#wiki)
-    - [Objectives](#objectives)
-    - [Tips](#tips)
-    - [Enemies](#enemies)
-    - [Miscellaneous](#miscellaneous)
-    - [Levels](#levels)
-    - [Leaderboards](#leaderboards)
-- [Installation](#installation)
-  - [Setting Up Firebase Environment](#setting-up-firebase-environment)
-- [References](#references)
-
----
